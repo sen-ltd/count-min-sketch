@@ -146,3 +146,10 @@ src/main.rs — clap CLI: new / add / query / merge / info, file or stdin
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://qiita.com/sen-ltd/items/5bd615f8a27c2104a991
+- 📝 dev.to: https://dev.to/sendotltd/building-a-count-min-sketch-cli-in-rust-sizing-from-a-target-error-d-counters-from-two-hashes-39ol
+<!-- /sen-publish:links -->
