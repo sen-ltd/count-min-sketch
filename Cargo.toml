@@ -1,0 +1,20 @@
+[package]
+name = "count-min-sketch"
+version = "0.1.0"
+edition = "2021"
+description = "A Count-Min sketch on the command line — frequency estimation in fixed memory, sized (w,d) from a target error and confidence, k counters per item via double hashing, one-sided error (never underestimates), and mergeable sketches. Single clap dep, hand-rolled everything else."
+license = "MIT"
+
+[[bin]]
+name = "cms"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
+opt-level = "z"
+panic = "abort"
